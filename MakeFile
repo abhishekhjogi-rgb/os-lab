@@ -1,0 +1,7 @@
+obj -m += hello_proc.o
+all:
+    make -c/lib/modules/$(shell uname -r)
+    /build m=$(pwd) modules
+clean:
+    make -c/lib/modules/$(shell uname -r)
+    /build m=$(pwd) clean
